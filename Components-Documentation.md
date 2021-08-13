@@ -1,4 +1,4 @@
-# Components
+# Scripts
 - **PomodoroTimer.cs** - Our main component which is responsible for controlling the timer which includes many helper functions such as:
 	-  `Play()`
 	-  `Pause()`
