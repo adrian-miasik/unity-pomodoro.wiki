@@ -1,4 +1,6 @@
-# Scripts
+# Components
+<img src="https://github.com/adrian-miasik/unity-pomodoro/blob/develop/sources/dev/components.png" width="640"/>
+
 ## Entry Point
 - **PomodoroTimer.cs** - Our main component which is responsible for controlling the timer which includes many helper functions such as:
 	-  `Play()`
