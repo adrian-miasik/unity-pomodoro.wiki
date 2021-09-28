@@ -1,0 +1,28 @@
+# Keyboard Controls
+## Legend
+| Action                           | Hotkey              |
+| -------------------------------- | ------------------- |
+| Play / Pause Timer               | `Spacebar`          |
+| Restart Timer                    | `R`                 |
+| Switch Timer Mode (Work / Break) | `Ctrl + R`          |
+| Select All Digits                | `Ctrl + A`          |
+| Copy                             | `Ctrl + C`          |
+| Paste                            | `Ctrl + V`          |
+| Cycle Through Digits             | `Tab`               |
+| Select Next Digit                | `Right Arrow`       |
+| Select Previous Digit            | `Left Arrow`        |
+| Deselect Digit                   | `Escape`            |
+| Increment Digit                  | `Up Arrow`          |
+| Decrement Digit                  | `Down Arrow`        |
+| Delete / Clear Digit             | `Delete` / `Return` |
+
+## Changelog
+Keyboard support was initially introduced in Version 1.1.0 (See [Pull Request](https://github.com/adrian-miasik/unity-pomodoro/pull/5))
+- Added Play / Pause Timer Hotkey (01216c42ac41e6a82d6cdb2e1c48f05405ebd390 & 2cb4035e53fd2036ad75e59c01e6a078e7e41738 & 8bad142c896e4129e46bd304b7982e08c0f800b9)
+- Added Restart Timer Hotkey (408e02fe1acdee1a06194d4efb3cdc3a21f19e2b)
+- Added Switch Timer Mode Hotkey (408e02fe1acdee1a06194d4efb3cdc3a21f19e2b)
+- Added Select All Hotkey (01216c42ac41e6a82d6cdb2e1c48f05405ebd390)
+- Added Copy & Paste Functionality (01216c42ac41e6a82d6cdb2e1c48f05405ebd390)
+- Added Digit Cycling (01216c42ac41e6a82d6cdb2e1c48f05405ebd390 & 9fbc5e05545e4f730abc016df5c3e77e7ee2e3e7)
+- Added Deselect Hotkey (01216c42ac41e6a82d6cdb2e1c48f05405ebd390)
+- Added Delete / Clear Digit Hotkey (01216c42ac41e6a82d6cdb2e1c48f05405ebd390 & 678bf299c663f7583413962befde8660f7216064)
