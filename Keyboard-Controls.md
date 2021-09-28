@@ -17,7 +17,8 @@
 | Delete / Clear Digit             | `Delete` / `Return` |
 
 ## Changelog
-Keyboard support was initially introduced in Version 1.1.0 (See [Pull Request](https://github.com/adrian-miasik/unity-pomodoro/pull/5))
+Keyboard support was initially introduced in Version 1.1.0
+### v1.1.0 - [Pull Request](https://github.com/adrian-miasik/unity-pomodoro/pull/5)
 - Added Play / Pause Timer Hotkey (01216c42ac41e6a82d6cdb2e1c48f05405ebd390 & 2cb4035e53fd2036ad75e59c01e6a078e7e41738 & 8bad142c896e4129e46bd304b7982e08c0f800b9)
 - Added Restart Timer Hotkey (408e02fe1acdee1a06194d4efb3cdc3a21f19e2b)
 - Added Switch Timer Mode Hotkey (408e02fe1acdee1a06194d4efb3cdc3a21f19e2b)
