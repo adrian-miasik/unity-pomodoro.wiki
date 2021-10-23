@@ -1,5 +1,5 @@
 Welcome to the unity-pomodoro wiki!
 
-Table of Contents:
+Documentation:
 - [Component Documentation](https://github.com/adrian-miasik/unity-pomodoro/wiki/Components-Documentation)
 - [Keyboard Controls](https://github.com/adrian-miasik/unity-pomodoro/wiki/Keyboard-Controls)
