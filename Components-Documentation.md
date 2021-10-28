@@ -1,3 +1,5 @@
+# Disclaimer: This document will be updated in the coming days - This document is based on v1.1.0
+
 # Scripts
 - **PomodoroTimer.cs** - Our main component which is responsible for controlling the timer which includes many helper functions such as:
 	-  `Play()`
