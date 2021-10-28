@@ -1,24 +1,31 @@
 # Keyboard Controls
 ## Legend
-| Action                           | Hotkey              |
-| -------------------------------- | ------------------- |
-| Play / Pause Timer               | `Spacebar`          |
-| Restart Timer                    | `R`                 |
-| Switch Timer Mode (Work / Break) | `Q` / `Ctrl + R`    | 
-| Select All Digits                | `Ctrl + A`          |
-| Copy                             | `Ctrl + C`          |
-| Paste                            | `Ctrl + V`          |
-| Cycle Through Digits             | `Tab`               |
-| Select Next Digit                | `Right Arrow`       |
-| Select Previous Digit            | `Left Arrow`        |
-| Deselect Digit                   | `Escape`            |
-| Increment Digit                  | `Up Arrow`          |
-| Decrement Digit                  | `Down Arrow`        |
-| Delete / Clear Digit             | `Delete` / `Return` |
+| Action                                  | Hotkey              |
+| --------------------------------------- | ------------------- |
+| Play / Pause Timer                      | `Spacebar`          |
+| Restart Timer                           | `R`                 |
+| Switch Timer Mode (Work / Break)        | `Q` / `Ctrl + R`    |
+| Select All Digits                       | `Ctrl + A`          |
+| Copy                                    | `Ctrl + C`          |
+| Paste                                   | `Ctrl + V`          |
+| Cycle Through Digits                    | `Tab`               |
+| Select Next Digit                       | `Right Arrow`       |
+| Select Previous Digit                   | `Left Arrow`        |
+| Deselect Digit                          | `Escape`            |
+| Increment Digit                         | `Up Arrow`          |
+| Decrement Digit                         | `Down Arrow`        |
+| Delete / Clear Digit                    | `Delete` / `Return` |
+| Swap digit layout to Full               | `F1`                |
+| Swap digit layout to Detail             | `F2`                |
+| Swap digit layout to Standard (Default) | `F3`                |
+| Swap digit layout to Simple             | `F4`                |
+| Swap digit layout to Bare               | `F5`                |
 
 ## Changelog
 Keyboard support was initially introduced in Version 1.1.0
 
+### v1.3.0
+- Added hotkeys for switching digit layouts (#13)
 ### v1.2.0
 - Added Alternative/Secondary Switch Timer Mode Hotkey (`Q`) (3d27bbbad52b99ecbfdd3b5dcf8fc82cf9ac7fd9)
 ### v1.1.0
