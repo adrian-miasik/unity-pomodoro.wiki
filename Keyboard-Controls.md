@@ -15,17 +15,17 @@
 | Increment Digit                         | `Up Arrow`          |
 | Decrement Digit                         | `Down Arrow`        |
 | Delete / Clear Digit                    | `Delete` / `Return` |
-| Swap digit layout to Full               | `F1`                |
-| Swap digit layout to Detail             | `F2`                |
-| Swap digit layout to Standard (Default) | `F3`                |
-| Swap digit layout to Simple             | `F4`                |
-| Swap digit layout to Bare               | `F5`                |
+| Swap Digit Layout to Full               | `F1`                |
+| Swap Digit Layout to Detail             | `F2`                |
+| Swap Digit Layout to Standard (Default) | `F3`                |
+| Swap Digit Layout to Simple             | `F4`                |
+| Swap Digit Layout to Bare               | `F5`                |
 
 ## Changelog
 Keyboard support was initially introduced in Version 1.1.0
 
 ### v1.3.0
-- Added hotkeys for switching digit layouts (#13)
+- Added hotkeys for switching digit layouts (PR #13)
 ### v1.2.0
 - Added Alternative/Secondary Switch Timer Mode Hotkey (`Q`) (3d27bbbad52b99ecbfdd3b5dcf8fc82cf9ac7fd9)
 ### v1.1.0
