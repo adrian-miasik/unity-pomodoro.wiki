@@ -1,12 +1,3 @@
-# Abbreviations
-| Abbreviation | Notes        |
-| ------------ | ------------ |
-| DD           | Days         |
-| HH           | Hours        |
-| MM           | Minutes      |
-| SS           | Seconds      |
-| MS           | Milliseconds | 
-
 # Supported Formats
 | Name               | Structure      | Hotkey |
 | ------------------ | -------------- | ------ |
@@ -15,3 +6,12 @@
 | Standard (Default) | HH_MM_SS       | `F3`   |
 | Simple             | MM_SS          | `F4`   |
 | Bare               | SS             | `F5`   | 
+
+# Abbreviations
+| Abbreviation | Represents   | 
+| ------------ | ------------ |
+| DD           | Days         |
+| HH           | Hours        |
+| MM           | Minutes      |
+| SS           | Seconds      |
+| MS           | Milliseconds |
