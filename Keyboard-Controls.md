@@ -5,6 +5,7 @@
 | Play / Pause Timer                      | `Spacebar`          |
 | Restart Timer                           | `R`                 |
 | Switch Timer Mode (Work / Break)        | `Q` / `Ctrl + R`    |
+| Switch Theme (Light / Dark)             | `1` / `Numpad 1`    | 
 | Select All Digits                       | `Ctrl + A`          |
 | Copy                                    | `Ctrl + C`          |
 | Paste                                   | `Ctrl + V`          |
