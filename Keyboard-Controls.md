@@ -1,10 +1,10 @@
 # Keyboard Controls
 ## Legend
-| Action                                    | Hotkey (< 1.7.0)   | Hotkey (>= 1.7.0) |
+| Action                                    | Hotkey (< 1.7.0)    | Hotkey (>= 1.7.0) |
 | ----------------------------------------- | ------------------- | ----------------- |
 | Play / Pause Timer                        | `Spacebar`          | No changes        |
 | Restart Timer                             | `R`                 | No changes        |
-| Restart Application                       | N/A                 | `F5`              | 
+| Restart Application                       | -                   | `F5`              |
 | Switch Timer Mode (Work / Break)          | `Q` / `Ctrl + R`    | No changes        |
 | Switch Theme (Light / Dark)               | `1` / `Numpad 1`    | `T` / `Ctrl + U`  |
 | Switch Digit Layout to Full               | `F1`                | `Ctrl + F1`       |
